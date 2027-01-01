@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy - Danit, the application for Android phones</title>
+<style>
+body { font-family: -apple-system, system-ui, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #333; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-top: 28px; }
+p { margin: 12px 0; }
+</style>
+</head>
+<body>
+<h1>Privacy</h1>
+<p><strong>Danit</strong>, the application for Android phones: a talking avatar for speaking English</p>
+<p>Last updated: December 31, 2026</p>
+
+<h2>In short</h2>
+<p>Your voice stays on your phone. The <em>text</em> of what you say is sent to an AI service so that Danit can answer. Nothing you say is stored by the application or by its servers, unless you press "Report" yourself. No account, no advertising, no tracking.</p>
+
+<h2>Your microphone</h2>
+<p>Android asks you whether the application may use the microphone. It is open only after you have pressed the big button. It closes when you switch it off, when you leave the application, and after about three quiet minutes. As long as it is open, words that other people say near the phone can also become a question to Danit.</p>
+<p>Your speech is turned into text inside the application, on your phone. The sound itself is not sent anywhere and is not saved; only the recognised words are sent.</p>
+
+<h2>Your questions</h2>
+<p>The text of your question, together with the earlier lines of the same conversation (at most the last twenty), is sent to a small server that belongs to Danit (hosted by Vercel). The server passes it to the Claude API of Anthropic, which writes Danit's answer. The server keeps no record of what you say or of the answers; its log holds technical figures only (time, sizes, speed). Anthropic handles the text under its own terms and privacy policy.</p>
+<p>When you begin to speak, press the button or type, the application may send this server an empty message to wake it. It contains none of your words. It also sends a random number made for this visit and whether the question was spoken or typed; the server does not store them.</p>
+
+<h2>Danit's voice</h2>
+<p>On a quick phone the application makes Danit's voice itself. On a slower phone the sounds of <em>Danit's answer</em> (a list of numbers, one for each sound) are sent to a second small server of ours (hosted by Vercel). It passes them to the voice service DeepInfra and brings back the finished voice. Your own voice and your own words are never sent there. Our server keeps nothing of it; DeepInfra handles it under its own terms and privacy policy.</p>
+
+<h2>"Report"</h2>
+<p>The word "Report" stands at the bottom of the screen in newer versions of the application. Press it when an answer of Danit is offensive, wrong or dangerous. Only then, and only after you have chosen a reason, her last answer, your question before it and the reason are sent to us and kept, so that we can look at the answer and correct it. Reports are deleted after 90 days at the latest.</p>
+
+<h2 id="join">If you ask to test the application (the form on the page for testers)</h2>
+<p>There you write the e-mail address of your Google account and, if you like, your phone number and your first language. The form is encrypted when it arrives at our server (hosted by Vercel), and it can only be opened on the developer's own computer. The details are used to put you on the list of testers at Google Play (Google gets your e-mail address for this), to know who takes part and to contact you about this test, and for nothing else. They are not sold and not used for advertising, and they are deleted when the test is over. To have yours deleted earlier, write to the contact address that Google Play shows for the application, or tell us on the page of the repository named below; do not write your address there.</p>
+<h2>Please do not tell Danit private things</h2>
+<p>Danit does not ask for personal details. Do not give her passwords, addresses, health details or private information about yourself or other people.</p>
+
+<h2>Downloads and your IP address</h2>
+<p>The application downloads its parts from several hosts: the page and its texts from GitHub Pages, program libraries from jsDelivr, the voice and speech models from Hugging Face. Like every web server, each of them and our two servers see your IP address. Our servers also hold it in memory for a short time to limit the number of questions and sentences per visitor.</p>
+
+<h2>What stays on your phone</h2>
+<p>The downloaded models, the sound of sentences that Danit has already said (at most 40 MB), how quick your phone is, and your choices of her buttons. All of it is deleted when you delete the application.</p>
+<p>A trial version that was not installed from Google Play may ask at the end of a conversation whether you want to send its figures (speeds and sizes, no words and no sound). They are sent only when you press "Send", with a program that you choose yourself.</p>
+
+<h2>Age</h2>
+<p>The application is meant for adults, 18 and over.</p>
+
+<h2>Changes</h2>
+<p>If this text changes, the new text and its date appear on this page.</p>
+
+<h2>Contact</h2>
+<p>Questions about this page: through its GitHub repository,</p>
+<p><a href="https://github.com/shir-openu/danit-phone-app/issues">https://github.com/shir-openu/danit-phone-app/issues</a></p>
+
+<p style="margin-top:36px;color:#777;font-size:14px">&copy; Shir Sivroni</p>
+</body>
+</html>
